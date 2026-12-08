@@ -1948,6 +1948,21 @@ section,
   aspect-ratio: 4/3;
 }
 
+/* Opt-in: show the whole image at its natural aspect ratio (no cropping) */
+.portfolio .portfolio-item .entry-image.entry-image-full {
+  aspect-ratio: auto;
+}
+
+.portfolio .portfolio-item .entry-image.entry-image-full img {
+  display: block;
+  height: auto;
+  object-fit: contain;
+}
+
+.portfolio .portfolio-entry:hover .entry-image.entry-image-full img {
+  transform: none;
+}
+
 @media (min-width: 1200px) {
   .portfolio .portfolio-item .entry-title {
     font-size: 20px;
