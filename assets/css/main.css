@@ -1875,6 +1875,14 @@ section,
   margin: 0 0 20px;
 }
 
+.portfolio .portfolio-entry .entry-image .entry-overlay .entry-description {
+  color: var(--contrast-color);
+  font-size: 13px;
+  line-height: 1.4;
+  margin: -12px 0 14px;
+  opacity: 0.85;
+}
+
 .portfolio .portfolio-entry .entry-image .entry-overlay .entry-links {
   display: flex;
   gap: 15px;
