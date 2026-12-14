@@ -1958,14 +1958,13 @@ section,
 
 /* Opt-in: show the whole image at its natural aspect ratio (no cropping) */
 .portfolio .portfolio-item .entry-image.entry-image-full {
-  aspect-ratio: 16/9;
-  overflow: hidden;
+  aspect-ratio: auto;
 }
 
 .portfolio .portfolio-item .entry-image.entry-image-full img {
   display: block;
   width: 100%;
-  height: 100%;
+  height: auto;
   object-fit: contain;
 }
 

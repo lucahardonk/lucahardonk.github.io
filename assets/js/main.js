@@ -147,19 +147,34 @@
     let filter = isotopeItem.getAttribute('data-default-filter') ?? '*';
     let sort = isotopeItem.getAttribute('data-sort') ?? 'original-order';
 
-    let initIsotope;
-    imagesLoaded(isotopeItem.querySelector('.isotope-container'), function() {
-      initIsotope = new Isotope(isotopeItem.querySelector('.isotope-container'), {
-        itemSelector: '.isotope-item',
-        layoutMode: layout,
-        filter: filter,
-        sortBy: sort
-      });
+    const container = isotopeItem.querySelector('.isotope-container');
+    let initIsotope = new Isotope(container, {
+      itemSelector: '.isotope-item',
+      layoutMode: layout,
+      filter: filter,
+      sortBy: sort
     });
 
-    window.addEventListener('load', function() {
-      if (initIsotope) initIsotope.layout();
+    // Tile heights depend on the posters' natural size, and the posters are
+    // lazy-loaded (some only when scrolled near). Re-run the masonry layout
+    // every time an image finishes loading, batched to one per frame, so tiles
+    // never stay positioned with stale (zero) image heights.
+    let relayoutPending = false;
+    const relayout = function() {
+      if (relayoutPending) return;
+      relayoutPending = true;
+      requestAnimationFrame(function() {
+        relayoutPending = false;
+        initIsotope.layout();
+      });
+    };
+    container.querySelectorAll('img').forEach(function(img) {
+      if (!img.complete) {
+        img.addEventListener('load', relayout);
+        img.addEventListener('error', relayout);
+      }
     });
+    window.addEventListener('load', relayout);
 
     isotopeItem.querySelectorAll('.isotope-filters li').forEach(function(filters) {
       filters.addEventListener('click', function() {
