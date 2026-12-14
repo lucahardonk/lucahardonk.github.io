@@ -155,10 +155,10 @@
       sortBy: sort
     });
 
-    // Tile heights depend on the posters' natural size, and the posters are
-    // lazy-loaded (some only when scrolled near). Re-run the masonry layout
-    // every time an image finishes loading, batched to one per frame, so tiles
-    // never stay positioned with stale (zero) image heights.
+    // Tile heights are reserved up front by the width/height attributes on each
+    // portfolio <img> (index.html), so the first layout is already correct.
+    // As a safety net, re-run the layout (batched to one per frame) whenever an
+    // image finishes loading or fails, and on window load.
     let relayoutPending = false;
     const relayout = function() {
       if (relayoutPending) return;
