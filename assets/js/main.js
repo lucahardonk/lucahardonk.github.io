@@ -251,4 +251,57 @@
   window.addEventListener('load', navmenuScrollspy);
   document.addEventListener('scroll', navmenuScrollspy);
 
+  /**
+   * Email Me button: lets the default mailto: action open the mail client and
+   * copies the address at the same time so it can be pasted straight in.
+   */
+  const emailMeBtn = document.querySelector('#email-me-btn');
+  const emailCopyStatus = document.querySelector('#email-copy-status');
+
+  function copyTextFallback(text) {
+    const scratch = document.createElement('textarea');
+    scratch.value = text;
+    scratch.setAttribute('readonly', '');
+    scratch.style.position = 'fixed';
+    scratch.style.top = '-1000px';
+    scratch.style.opacity = '0';
+    document.body.appendChild(scratch);
+    scratch.select();
+    let copied = false;
+    try {
+      copied = document.execCommand('copy');
+    } catch (err) {
+      copied = false;
+    }
+    document.body.removeChild(scratch);
+    return copied;
+  }
+
+  function showEmailCopyStatus(message) {
+    emailCopyStatus.textContent = message;
+    emailCopyStatus.classList.add('is-visible');
+  }
+
+  if (emailMeBtn && emailCopyStatus) {
+    emailMeBtn.addEventListener('click', function() {
+      const email = emailMeBtn.getAttribute('data-email');
+      if (!email) return;
+      const message = `Email opened — ${email} copied, ready to paste`;
+
+      // navigator.clipboard is unavailable over plain http (e.g. http://localhost),
+      // so fall back to a temporary textarea selection.
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email)
+          .then(() => showEmailCopyStatus(message))
+          .catch(() => {
+            if (copyTextFallback(email)) {
+              showEmailCopyStatus(message);
+            }
+          });
+      } else if (copyTextFallback(email)) {
+        showEmailCopyStatus(message);
+      }
+    });
+  }
+
 })();

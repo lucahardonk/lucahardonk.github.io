@@ -667,6 +667,9 @@ section,
   border-radius: 50px;
   text-decoration: none;
   transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
 }
 
 .hero .hero-actions .btn.btn-primary {
@@ -2487,6 +2490,39 @@ section,
 
 .contact .contact-form .btn:hover {
   background-color: color-mix(in srgb, var(--accent-color), var(--contrast-color) 20%);
+}
+
+.contact .contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.contact .email-copy-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 1rem;
+  padding: 0.45rem 1rem;
+  border-radius: 2rem;
+  font-size: 0.9rem;
+  color: var(--accent-color);
+  background: color-mix(in srgb, var(--accent-color), transparent 92%);
+  border: 1px solid color-mix(in srgb, var(--accent-color), transparent 82%);
+  opacity: 0;
+  transform: translateY(-0.25rem);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.contact .email-copy-status:empty {
+  display: none;
+}
+
+.contact .email-copy-status.is-visible {
+  opacity: 1;
+  transform: none;
 }
 
 /*--------------------------------------------------------------
