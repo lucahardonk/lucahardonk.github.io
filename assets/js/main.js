@@ -1,9 +1,6 @@
 /**
-* Template Name: Style
-* Template URL: https://bootstrapmade.com/style-bootstrap-portfolio-template/
-* Updated: Jul 02 2025 with Bootstrap v5.3.7
-* Author: BootstrapMade.com
-* License: https://bootstrapmade.com/license/
+* Luca Hardonk — Robotics & AI Engineering portfolio
+* Main stylesheet/script entry point for the static GitHub Pages site.
 */
 
 (function() {
@@ -116,23 +113,6 @@
   }
 
   /**
-   * Animate the skills items on reveal
-   */
-  let skillsAnimation = document.querySelectorAll('.skills-animation');
-  skillsAnimation.forEach((item) => {
-    new Waypoint({
-      element: item,
-      offset: '80%',
-      handler: function(direction) {
-        let progress = item.querySelectorAll('.progress .progress-bar');
-        progress.forEach(el => {
-          el.style.width = el.getAttribute('aria-valuenow') + '%';
-        });
-      }
-    });
-  });
-
-  /**
    * Initiate glightbox
    */
   const glightbox = GLightbox({
@@ -148,17 +128,21 @@
     let sort = isotopeItem.getAttribute('data-sort') ?? 'original-order';
 
     const container = isotopeItem.querySelector('.isotope-container');
+    if (!container || typeof Isotope === 'undefined') return;
+
     let initIsotope = new Isotope(container, {
       itemSelector: '.isotope-item',
       layoutMode: layout,
       filter: filter,
-      sortBy: sort
+      sortBy: sort,
+      percentPosition: true
     });
 
     // Tile heights are reserved up front by the width/height attributes on each
     // portfolio <img> (index.html), so the first layout is already correct.
-    // As a safety net, re-run the layout (batched to one per frame) whenever an
-    // image finishes loading or fails, and on window load.
+    // Once every image has settled (loaded or failed) re-run the layout so the
+    // masonry columns match the final content, and keep a batched safety net for
+    // late arrivals and window resize/load.
     let relayoutPending = false;
     const relayout = function() {
       if (relayoutPending) return;
@@ -168,17 +152,25 @@
         initIsotope.layout();
       });
     };
-    container.querySelectorAll('img').forEach(function(img) {
-      if (!img.complete) {
-        img.addEventListener('load', relayout);
-        img.addEventListener('error', relayout);
-      }
-    });
+
+    if (typeof imagesLoaded === 'function') {
+      imagesLoaded(container, relayout).on('progress', relayout);
+    } else {
+      container.querySelectorAll('img').forEach(function(img) {
+        if (!img.complete) {
+          img.addEventListener('load', relayout);
+          img.addEventListener('error', relayout);
+        }
+      });
+    }
     window.addEventListener('load', relayout);
 
     isotopeItem.querySelectorAll('.isotope-filters li').forEach(function(filters) {
       filters.addEventListener('click', function() {
-        isotopeItem.querySelector('.isotope-filters .filter-active').classList.remove('filter-active');
+        const active = isotopeItem.querySelector('.isotope-filters .filter-active');
+        if (active) {
+          active.classList.remove('filter-active');
+        }
         this.classList.add('filter-active');
         initIsotope.arrange({
           filter: this.getAttribute('data-filter')

@@ -7,16 +7,16 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Index - Style Bootstrap Template</title>
-  <meta name="description" content="">
-  <meta name="keywords" content="">
+  <title>Luca Hardonk — Robotics & AI Engineer</title>
+  <meta name="description" content="Robotics & AI Engineering portfolio of Luca Hardonk — ROS 2, humanoid robotics, mechatronics, simulation, CAD/CAM, and embedded systems.">
+  <meta name="keywords" content="Robotics Engineer, AI, ROS 2, Humanoid Robotics, Mechatronics, Simulation, CAD/CAM, Embedded Systems, Luca Hardonk">
 
   <script>
   // ======= GLOBAL PORTFOLIO STATS =======
   const GLOBAL_STATS = {
-    projectsCompleted: 30,
-    yearsExperience: 5,
-    systemsDeployed: 10
+    projectsCompleted: 34,
+    yearsExperience: 8,
+    systemsDeployed: 6
   };
   </script>
 
@@ -37,15 +37,7 @@
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
-  <link href="assets/css/main.css?v=20261214b" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: Style
-  * Template URL: https://bootstrapmade.com/style-bootstrap-portfolio-template/
-  * Updated: Jul 02 2025 with Bootstrap v5.3.7
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  <link href="assets/css/main.css?v=20261221" rel="stylesheet">
 </head>
 
 <body class="index-page">
@@ -73,36 +65,17 @@
         </a>
 
         <div class="social-links text-center">
-          <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
-          <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
-          <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
-          <a href="#" class="google-plus"><i class="bi bi-skype"></i></a>
-          <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
+          <a href="https://github.com/lucahardonk" target="_blank" rel="noopener" class="github"><i class="bi bi-github"></i></a>
+          <a href="mailto:luca.hardonk@gmail.com" class="email"><i class="bi bi-envelope"></i></a>
         </div>
 
         <ul>
           <li><a href="#hero">Home</a></li>
           <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
           <li><a href="#resume">Resume</a></li>
+          <li><a href="#events">Events</a></li>
           <li><a href="#portfolio">Portfolio</a></li>
-          <li><a href="#services">Services</a></li>
-          <li class="dropdown"><a href="#"><span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-            <ul>
-              <li><a href="#">Dropdown 1</a></li>
-              <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-                <ul>
-                  <li><a href="#">Deep Dropdown 1</a></li>
-                  <li><a href="#">Deep Dropdown 2</a></li>
-                  <li><a href="#">Deep Dropdown 3</a></li>
-                  <li><a href="#">Deep Dropdown 4</a></li>
-                  <li><a href="#">Deep Dropdown 5</a></li>
-                </ul>
-              </li>
-              <li><a href="#">Dropdown 2</a></li>
-              <li><a href="#">Dropdown 3</a></li>
-              <li><a href="#">Dropdown 4</a></li>
-            </ul>
-          </li>
           <li><a href="#contact">Contact</a></li>
         </ul>
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
@@ -121,21 +94,21 @@
 
           <div class="col-lg-6 hero-content" data-aos="fade-right" data-aos-delay="100">
             <div class="content-wrapper">
-              <h1 class="hero-title">Creative <span class="typed" data-typed-items="Engineer, Software Developer, 3D Designer, Roboteer "></span></h1>
-              <p class="lead">I design innovative solutions that blend technology and creativity. My main focus is Robotics, an interdisciplinary field where engineering, mechanics, AI, and software development converge.</p>
-              <!--use global varible defined at top, no hard coded values -->
+              <h1 class="hero-title">Creative <span class="typed" data-typed-items="Robotics Engineer, Mechatronics Builder, ROS 2 Developer, AI & Embedded Systems"></span></h1>
+              <p class="lead">I design intelligent machines that blend mechanics, electronics and software. My main focus is Robotics — the interdisciplinary field where engineering, AI, and embedded systems converge into robots that move, sense and think.</p>
+              <!-- Stats mirror GLOBAL_STATS defined in <head>; static values below are the no-JS fallback. -->
               <div class="hero-stats" data-aos="fade-up" data-aos-delay="200">
                 <div class="stat-item">
-                  <span class="purecounter" data-purecounter-start="0" data-purecounter-end="0" data-purecounter-duration="1">0</span>
+                  <span class="purecounter" data-purecounter-start="0" data-purecounter-end="34" data-purecounter-duration="1">34</span>
                   <span class="stat-label">Projects Completed</span>
                 </div>
                 <div class="stat-item">
-                  <span class="purecounter" data-purecounter-start="0" data-purecounter-end="0" data-purecounter-duration="1">0</span>
-                  <span class="stat-label">Years Experience</span>
+                  <span class="purecounter" data-purecounter-start="0" data-purecounter-end="8" data-purecounter-duration="1">8</span>
+                  <span class="stat-label">Years Building &amp; Prototyping</span>
                 </div>
                 <div class="stat-item">
-                  <span class="purecounter" data-purecounter-start="0" data-purecounter-end="0" data-purecounter-duration="1">0</span>
-                  <span class="stat-label">Systems deployed</span>
+                  <span class="purecounter" data-purecounter-start="0" data-purecounter-end="6" data-purecounter-duration="1">6</span>
+                  <span class="stat-label">Deployed Real-World Systems</span>
                 </div>
               </div>
 
@@ -145,10 +118,8 @@
               </div>
 
               <div class="social-links" data-aos="fade-up" data-aos-delay="400">
-                <a href="#"><i class="bi bi-twitter-x"></i></a>
-                <a href="#"><i class="bi bi-linkedin"></i></a>
-                <a href="https://github.com/lucahardonk" target="_blank" rel="noopener"><i class="bi bi-github"></i></a>
-                <a href="#"><i class="bi bi-instagram"></i></a>
+                <a href="https://github.com/lucahardonk" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                <a href="mailto:luca.hardonk@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
               </div>
             </div>
           </div>
@@ -207,9 +178,9 @@
           <div class="col-lg-7" data-aos="fade-left" data-aos-delay="500">
             <div class="about-content">
               <div class="intro">
-                <h2>Hi, I'm Luca - a Creative Robotics Engineer</h2>
-                <p> I am a robotics engineer passionate about designing intelligent systems, building embedded solutions, and merging creativity with engineering. 
-                    From rapid prototyping to full hardware–software integration, I love turning ideas into reality, working machines that solve meaningful problems for various needs.
+                <h2>Hi, I'm Luca — a Robotics & AI Engineer</h2>
+                <p>I am a robotics engineer passionate about designing intelligent systems, building embedded solutions, and closing the gap between mechanical design and software.
+                    From rapid prototyping to full hardware–software integration, I turn ideas into working machines that solve real problems — and I am currently working towards humanoid robots that can move, perceive and reason.
                 </p>
               </div>
 
@@ -218,15 +189,15 @@
                   <div class="skill-icon">
                     <i class="bi bi-box"></i>
                   </div>
-                  <h4>3D Design</h4>
-                  <p>3D modelling is the basis for every developer, enabling the creation of detailed and functional prototypes.</p>
+                  <h4>Mechanical Design</h4>
+                  <p>3D modelling is the foundation of every robot, turning requirements into detailed, manufacturable and functional mechanisms.</p>
                 </div>
                 <div class="skill-item" data-aos="zoom-in" data-aos-delay="450">
                   <div class="skill-icon">
                     <i class="bi bi-code-slash"></i>
                   </div>
-                  <h4>Full Stack Development</h4>
-                  <p>I learned to code by myself, mastered it in University and continuously improve through practical projects.</p>
+                  <h4>Robot Software</h4>
+                  <p>I taught myself to code, formalised it at university, and keep improving through ROS 2 projects, embedded firmware and simulation.</p>
                 </div>
                 <div class="skill-item" data-aos="zoom-in" data-aos-delay="500">
                   <div class="skill-icon">
@@ -248,34 +219,38 @@
                 </div>
                 <div class="timeline-item">
                   <div class="year">2019</div>
-                  <div class="description">Small 3D printing business and one academic year abroad at Abbey College Cambridge, UK </div>
+                  <div class="description">Small 3D printing business and one academic year abroad at Abbey College Cambridge, UK</div>
                 </div>
                 <div class="timeline-item">
                   <div class="year">2020</div>
-                  <div class="description">Joined University of Trento as Mechatronics Engineering student</div>
+                  <div class="description">Joined University of Trento as a Mechatronics Engineering student</div>
                 </div>
                 <div class="timeline-item">
                   <div class="year">2022</div>
-                  <div class="description">Second more professional CNC machine and custom computer build</div>
+                  <div class="description">Second, more professional CNC machine and a custom computer build</div>
                 </div>
                 <div class="timeline-item">
                   <div class="year">2023</div>
-                  <div class="description">Industrial grade smart home and first robotic arm prototype</div>
+                  <div class="description">Industrial-grade smart home and first robotic arm prototype</div>
                 </div>
                 <div class="timeline-item">
                   <div class="year">2024</div>
-                  <div class="description">First fully ROS based butler, mastered linux and networking, build custom servers</div>
+                  <div class="description">First fully ROS based butler; mastered Linux and networking, built custom servers</div>
                 </div>
                 <div class="timeline-item">
                   <div class="year">2025</div>
-                  <div class="description">Thesis on the Alpine robot and degree as software, comunication and electrical Engineer</div>
+                  <div class="description">Thesis on the ALPINE climbing robot and BSc as an IT & Communication Engineer</div>
+                </div>
+                <div class="timeline-item">
+                  <div class="year">2026</div>
+                  <div class="description">ALPINE prototype shown at IROS 2026 and Maker Faire Rome; started humanoid robotics research</div>
                 </div>
               </div>
 
               <div class="cta-section" data-aos="fade-up" data-aos-delay="400">
                 <div class="fun-fact">
                   <span class="emoji">☕</span>
-                  <span class="text">Tea-fueled Engineer based in Trento, Italy</span>
+                  <span class="text">Tea-fueled Engineer based in Trento, Italy (38123)</span>
                 </div>
                 <div class="action-buttons">
                   <a href="#portfolio" class="btn btn-primary">View My Work</a>
@@ -302,168 +277,75 @@
             <div class="skills-grid">
               <div class="row g-4">
 
-                <!-- 1. Design & Tools -->
+                <!-- 1. Robotics & ROS 2 -->
                 <div class="col-md-6" data-aos="flip-left" data-aos-delay="200">
                   <div class="skill-card">
                     <div class="skill-header">
-                      <i class="bi bi-palette"></i>
-                      <h3>Design &amp; Tools</h3>
+                      <i class="bi bi-robot"></i>
+                      <h3>Robotics &amp; ROS 2</h3>
                     </div>
-                    <div class="skills-animation">
-                      <div class="skill-item">
-                        <div class="skill-info">
-                          <span class="skill-name">Fusion 360</span>
-                          <span class="skill-percentage">85%</span>
-                        </div>
-                        <div class="skill-bar progress">
-                          <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                      </div>
-
-                      <div class="skill-item">
-                        <div class="skill-info">
-                          <span class="skill-name">Blender</span>
-                          <span class="skill-percentage">10%</span>
-                        </div>
-                        <div class="skill-bar progress">
-                          <div class="progress-bar" role="progressbar" aria-valuenow="10" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                      </div>
-
-                      <div class="skill-item">
-                        <div class="skill-info">
-                          <span class="skill-name">Cura Slicer</span>
-                          <span class="skill-percentage">68%</span>
-                        </div>
-                        <div class="skill-bar progress">
-                          <div class="progress-bar" role="progressbar" aria-valuenow="68" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                      </div>
+                    <div class="skill-tags">
+                      <span class="skill-tag">ROS 2 (Jazzy / Humble)</span>
+                      <span class="skill-tag">Nav2 &amp; SLAM</span>
+                      <span class="skill-tag">TF2 &amp; URDF</span>
+                      <span class="skill-tag">Differential Drive &amp; Kinematics</span>
+                      <span class="skill-tag">ODrive Motor Control</span>
+                      <span class="skill-tag">RPLIDAR &amp; Kinect v1</span>
+                      <span class="skill-tag">Humanoid Robotics</span>
                     </div>
-                  </div><!-- End Design Card -->
+                  </div><!-- End Robotics Card -->
                 </div>
 
-                <!-- 2. Cloud & DevOps -->
+                <!-- 2. Simulation -->
                 <div class="col-md-6" data-aos="flip-left" data-aos-delay="300">
                   <div class="skill-card">
                     <div class="skill-header">
-                      <i class="bi bi-cloud"></i>
-                      <h3>DevOps</h3>
+                      <i class="bi bi-cpu"></i>
+                      <h3>Simulation</h3>
                     </div>
-                    <div class="skills-animation">
-                      <div class="skill-item">
-                        <div class="skill-info">
-                          <span class="skill-name">Git</span>
-                          <span class="skill-percentage">90%</span>
-                        </div>
-                        <div class="skill-bar progress">
-                          <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                      </div>
-
-                      <div class="skill-item">
-                        <div class="skill-info">
-                          <span class="skill-name">Docker</span>
-                          <span class="skill-percentage">73%</span>
-                        </div>
-                        <div class="skill-bar progress">
-                          <div class="progress-bar" role="progressbar" aria-valuenow="73" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                      </div>
-
-                      <div class="skill-item">
-                        <div class="skill-info">
-                          <span class="skill-name">Ros2</span>
-                          <span class="skill-percentage">48%</span>
-                        </div>
-                        <div class="skill-bar progress">
-                          <div class="progress-bar" role="progressbar" aria-valuenow="48" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                      </div>
+                    <div class="skill-tags">
+                      <span class="skill-tag">Gazebo</span>
+                      <span class="skill-tag">Ignition / Gazebo Sim</span>
+                      <span class="skill-tag">NVIDIA Isaac Sim (building hands-on depth)</span>
                     </div>
-                  </div><!-- End DevOps Card -->
+                  </div><!-- End Simulation Card -->
                 </div>
 
-                <!-- 3. Backend Development (moved to position 3) -->
+                <!-- 3. CAD, 3D Printing & CNC -->
                 <div class="col-md-6" data-aos="flip-left" data-aos-delay="400">
                   <div class="skill-card">
                     <div class="skill-header">
-                      <i class="bi bi-server"></i>
-                      <h3>Backend Development</h3>
+                      <i class="bi bi-box-seam"></i>
+                      <h3>CAD, 3D Printing &amp; CNC</h3>
                     </div>
-                    <div class="skills-animation">
-                      <div class="skill-item">
-                        <div class="skill-info">
-                          <span class="skill-name">Flask / Python</span>
-                          <span class="skill-percentage">70%</span>
-                        </div>
-                        <div class="skill-bar progress">
-                          <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                      </div>
-
-                      <div class="skill-item">
-                        <div class="skill-info">
-                          <span class="skill-name">MQTT</span>
-                          <span class="skill-percentage">10%</span>
-                        </div>
-                        <div class="skill-bar progress">
-                          <div class="progress-bar" role="progressbar" aria-valuenow="10" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                      </div>
-
-                      <div class="skill-item">
-                        <div class="skill-info">
-                          <span class="skill-name">C++</span>
-                          <span class="skill-percentage">20%</span>
-                        </div>
-                        <div class="skill-bar progress">
-                          <div class="progress-bar" role="progressbar" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                      </div>
+                    <div class="skill-tags">
+                      <span class="skill-tag">SolidWorks</span>
+                      <span class="skill-tag">Fusion 360</span>
+                      <span class="skill-tag">Fusion CAM</span>
+                      <span class="skill-tag">Bambu Studio</span>
+                      <span class="skill-tag">Cura</span>
+                      <span class="skill-tag">Klipper</span>
+                      <span class="skill-tag">GRBL / CNC Machining</span>
                     </div>
-                  </div><!-- End Backend Card -->
+                  </div><!-- End CAD Card -->
                 </div>
 
-                <!-- 4. Frontend Development (moved to position 4) -->
+                <!-- 4. Software, Embedded & DevOps -->
                 <div class="col-md-6" data-aos="flip-left" data-aos-delay="500">
                   <div class="skill-card">
                     <div class="skill-header">
-                      <i class="bi bi-code-slash"></i>
-                      <h3>Frontend Development</h3>
+                      <i class="bi bi-terminal"></i>
+                      <h3>Software, Embedded &amp; DevOps</h3>
                     </div>
-                    <div class="skills-animation">
-                      <div class="skill-item">
-                        <div class="skill-info">
-                          <span class="skill-name">JavaScript</span>
-                          <span class="skill-percentage">60%</span>
-                        </div>
-                        <div class="skill-bar progress">
-                          <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                      </div>
-
-                      <div class="skill-item">
-                        <div class="skill-info">
-                          <span class="skill-name">HTML5</span>
-                          <span class="skill-percentage">20%</span>
-                        </div>
-                        <div class="skill-bar progress">
-                          <div class="progress-bar" role="progressbar" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                      </div>
-
-                      <div class="skill-item">
-                        <div class="skill-info">
-                          <span class="skill-name">CSS3</span>
-                          <span class="skill-percentage">20%</span>
-                        </div>
-                        <div class="skill-bar progress">
-                          <div class="progress-bar" role="progressbar" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                      </div>
+                    <div class="skill-tags">
+                      <span class="skill-tag">C++</span>
+                      <span class="skill-tag">Python</span>
+                      <span class="skill-tag">Linux (Ubuntu / Fedora / Raspberry Pi)</span>
+                      <span class="skill-tag">Docker &amp; Compose</span>
+                      <span class="skill-tag">Git</span>
+                      <span class="skill-tag">Networking &amp; Home Automation</span>
                     </div>
-                  </div><!-- End Frontend Card -->
+                  </div><!-- End Software Card -->
                 </div>
 
               </div>
@@ -474,14 +356,14 @@
           <div class="col-lg-4">
             <div class="skills-summary" data-aos="fade-left" data-aos-delay="200">
               <h3>Professional Expertise</h3>
-              <p>I am skilled in computer systems, Linux environments (WSL), ROS2, and full-stack development. I build custom servers and networks, design smart-home and embedded systems and develop robotics platforms. I also specialize in rapid prototyping, 3D modelling and creating functional hardware-software solutions across many different projects.</p>
+              <p>I build complete robotics platforms: mechanical design in CAD, 3D printed and CNC machined parts, embedded control, and ROS 2 software running on native Linux. My work spans simulation and real hardware, from mobile robots and manipulators to humanoid experiments, plus the Docker services, networking and custom servers that keep them deployed.</p>
               <div class="summary-stats">
                 <div class="stat-item" data-aos="zoom-in" data-aos-delay="300">
                   <div class="stat-circle">
                     <i class="bi bi-trophy"></i>
                   </div>
                   <div class="stat-info">
-                    <span class="stat-number">0+</span>
+                    <span class="stat-number stat-years">8+</span>
                     <span class="stat-label">Years Experience</span>
                   </div>
                 </div>
@@ -491,7 +373,7 @@
                     <i class="bi bi-diagram-3"></i>
                   </div>
                   <div class="stat-info">
-                    <span class="stat-number stat-projects">0+</span>
+                    <span class="stat-number stat-projects">34+</span>
                     <span class="stat-label">Projects Completed</span>
                   </div>
                 </div>
@@ -501,19 +383,30 @@
                     <i class="bi bi-pc"></i>
                   </div>
                   <div class="stat-info">
-                    <span class="stat-number stat-systems">0+</span>
+                    <span class="stat-number stat-systems">6+</span>
                     <span class="stat-label">Systems Deployed</span>
                   </div>
                 </div>
               </div>
 
               <div class="skills-badges" data-aos="fade-up" data-aos-delay="600">
-                <h4>Certifications</h4>
-                <div class="badge-list">
-                  <div class="skill-badge">ROS2 Certified</div>
-                  <div class="skill-badge">3D Printing </div>
-                  <div class="skill-badge">Code Developer</div>
-                  <div class="skill-badge">3D Designer</div>
+                <h4>Certifications &amp; Continuous Learning</h4>
+                <div class="cert-list">
+                  <div class="cert-item">
+                    <h5>The Construct Robotics Institute — Humanoid Robotics Masterclass</h5>
+                    <span class="cert-meta">2027 Cohort · starts April 5, 2027</span>
+                    <p>Admitted and enrolled in the 6-month selective program (20 spots) covering a 1.25m humanoid robot build, mechanics &amp; simulation, CAN bus electronics, Whole-Body Control / MPC, Reinforcement Learning locomotion, and Vision-Language-Action (VLA) models.</p>
+                  </div>
+                  <div class="cert-item">
+                    <h5>ROS 2 Specialization (Udemy — Edouard Renard)</h5>
+                    <span class="cert-meta">Completed</span>
+                    <p><em>ROS 2 Nav2 [Navigation 2 Stack] with SLAM and Navigation</em> (Completed) plus the <em>ROS 2 for Beginners</em> series — Jazzy, TF, URDF, RViz, Gazebo and Advanced Concepts.</p>
+                  </div>
+                  <div class="cert-item">
+                    <h5>Continuous Learning</h5>
+                    <span class="cert-meta">Ongoing</span>
+                    <p>Boot.dev for backend engineering and computer science fundamentals, and TryHackMe for cybersecurity and Linux networking.</p>
+                  </div>
                 </div>
               </div>
             </div><!-- End Skills Summary -->
@@ -540,15 +433,50 @@
             <div class="experience-section">
               <div class="section-header">
                 <h2><i class="bi bi-briefcase"></i> Professional Journey</h2>
-                <p class="section-subtitle">Despite being in the process of completing my degree, I have gained practical experience through professional grade projects now deployed and used by third parties.</p>
+                <p class="section-subtitle">Alongside my degree, I have gained practical experience through professional-grade projects that are now deployed and used by third parties.</p>
               </div>
 
               <div class="experience-cards">
                 <div class="experience-card" data-aos="zoom-in" data-aos-delay="300">
                   <div class="card-header">
                     <div class="role-info">
+                      <h3>Humanoid Robotics Research & Demos</h3>
+                      <h4>Unitree G1 · Whole-Body Control &amp; Voice AI</h4>
+                    </div>
+                    <span class="duration">2025 - Present</span>
+                  </div>
+                  <div class="card-body">
+                    <p>Bringing a Unitree G1 humanoid to life for public demonstrations: dance routines, real-time voice conversation and a growing knowledge-graph memory running on low-latency local inference.</p>
+                    <ul class="achievements">
+                      <li>Selected for The Construct Humanoid Robotics Masterclass (2027 cohort)</li>
+                      <li>Studying WBC/MPC, RL locomotion and Vision-Language-Action models</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="experience-card" data-aos="zoom-in" data-aos-delay="350">
+                  <div class="card-header">
+                    <div class="role-info">
+                      <h3>ALPINE Robot — Thesis Project</h3>
+                      <h4>Rope-Assisted Climbing Robot for Rock Wall Maintenance</h4>
+                    </div>
+                    <span class="duration">2022 - 2025</span>
+                  </div>
+                  <div class="card-body">
+                    <p>Bachelor's thesis on a rope-assisted climbing robot for the maintenance of alpine rock walls, operating on steep and unstructured mountain terrain, based on Ruben Malacarne's and Prof. Michele Focchi's research.</p>
+                    <ul class="achievements">
+                      <li>ESP32 control, ODrive Pro motor drivers, pneumatics and ROS 2</li>
+                      <li>Designed and machined the mechanism in Fusion 360</li>
+                      <li>Presented at IROS 2026 (Pittsburgh) and Maker Faire Rome</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="experience-card" data-aos="zoom-in" data-aos-delay="400">
+                  <div class="card-header">
+                    <div class="role-info">
                       <h3>Distributed Smart Home Platform</h3>
-                      <h4>Home Assistant & Industrial Controllers</h4>
+                      <h4>Home Assistant &amp; Industrial Controllers</h4>
                     </div>
                     <span class="duration">2020 - 2021</span>
                   </div>
@@ -562,7 +490,7 @@
                   </div>
                 </div>
 
-                <div class="experience-card" data-aos="zoom-in" data-aos-delay="400">
+                <div class="experience-card" data-aos="zoom-in" data-aos-delay="450">
                   <div class="card-header">
                     <div class="role-info">
                       <h3>Keyless Entrance Clearing System</h3>
@@ -574,19 +502,6 @@
                     <p>Distributed access control system enabling fully keyless check-in for a short-term rental, handling guest authorisation and entrance clearing without on-site staff.</p>
                   </div>
                 </div>
-
-                <div class="experience-card" data-aos="zoom-in" data-aos-delay="500">
-                  <div class="card-header">
-                    <div class="role-info">
-                      <h3>Alpine Robot - Thesis Project</h3>
-                      <h4>Robot for Alpine Rock Wall Maintenance</h4>
-                    </div>
-                    <span class="duration">2022 - 2025</span>
-                  </div>
-                  <div class="card-body">
-                    <p>Thesis work on a robotic system for the maintenance of alpine rock walls, operating on steep and unstructured mountain terrain.</p>
-                  </div>
-                </div>
               </div>
             </div>
           </div>
@@ -595,7 +510,7 @@
             <div class="education-section">
               <div class="section-header">
                 <h2><i class="bi bi-mortarboard"></i> Academic Excellence</h2>
-                <p class="section-subtitle">High-school academic merit scholarship, Best English Student Award (UK), excellence in Robotics exams. </p>
+                <p class="section-subtitle">High-school academic merit scholarship, Best English Student Award (UK), excellence in Robotics exams.</p>
               </div>
 
               <div class="education-timeline">
@@ -605,11 +520,11 @@
                   <div class="timeline-marker"></div>
                   <div class="education-content">
                     <div class="degree-header">
-                      <h3>Academic year Abbey College Cambrige, UK</h3>
+                      <h3>Academic year at Abbey College, Cambridge, UK</h3>
                       <span class="year">2019 - 2020</span>
                     </div>
-                    <h4 class="institution">Pre University year</h4>
-                    <p>In this year i focused on mastering the English language to prepare for higher education, revising Math and Physics for University, meanwhile learing the piano as autodidact.</p>
+                    <h4 class="institution">Pre-University Year</h4>
+                    <p>In this year I focused on mastering the English language to prepare for higher education, revising Maths and Physics for university, while learning the piano as an autodidact.</p>
                   </div>
                 </div>
 
@@ -617,11 +532,11 @@
                   <div class="timeline-marker"></div>
                   <div class="education-content">
                     <div class="degree-header">
-                      <h3>Undergraduate Mechatronics engineering</h3>
-                      <span class="year">2021 - 2023</span>
+                      <h3>Undergraduate Mechatronics Engineering</h3>
+                      <span class="year">2020 - 2023</span>
                     </div>
-                    <h4 class="institution">Trento University</h4>
-                    <p>Although this years have not been officialized by a degree, I Have Studied foundational concepts in Physics and Metallurgy, but not enought computer science for a proper robotics engineer</p>
+                    <h4 class="institution">University of Trento</h4>
+                    <p>Transitioned from Mechatronics to IT & Communication Engineering to build a strong software foundation for robotics, completing the 3-year BSc in 2 years. These years gave me a solid grounding in Physics, Materials and Metallurgy, mechanics and hands-on machine building.</p>
                   </div>
                 </div>
 
@@ -629,11 +544,11 @@
                   <div class="timeline-marker"></div>
                   <div class="education-content">
                     <div class="degree-header">
-                      <h3>Undergraduate in Electrical, Comunication and Information Technology engineering</h3>
-                      <span class="year">2023-2025</span>
+                      <h3>BSc in Electrical, Communication and Information Technology Engineering</h3>
+                      <span class="year">2023 - 2025</span>
                     </div>
-                    <h4 class="institution">Trento University</h4>
-                    <p>In this 2 years I managed to achieve a 3 year Undergraduate degree in IT, laying a strong software foundation for robotics </p>
+                    <h4 class="institution">University of Trento</h4>
+                    <p>In these 2 years I completed a 3-year undergraduate degree in IT with a thesis on the ALPINE climbing robot, laying a strong software foundation for robotics.</p>
                   </div>
                 </div>
 
@@ -641,11 +556,11 @@
                   <div class="timeline-marker"></div>
                   <div class="education-content">
                     <div class="degree-header">
-                      <h3>Master in Artificial Intelligence for robotics</h3>
-                      <span class="year">2025-Present</span>
+                      <h3>MSc in Artificial Intelligence for Robotics</h3>
+                      <span class="year">2025 - Present</span>
                     </div>
-                    <h4 class="institution">Trento University</h4>
-                    <p>Curerntly studing AI in the emerging AI era, with the intend of building smarter robots </p>
+                    <h4 class="institution">University of Trento</h4>
+                    <p>Currently studying AI in the emerging AI era, with the intent of building smarter robots that can learn from and adapt to the real world.</p>
                   </div>
                 </div>
               </div>
@@ -657,126 +572,72 @@
 
     </section><!-- /Resume Section -->
 
-    <!-- Services Section -->
-    <section id="services" class="services section">
+    <!-- Events & Talks Section -->
+    <section id="events" class="services section">
 
       <!-- Section Title -->
       <div class="container section-title">
-        <h2>Services</h2>
-        <p>Years of hands-on experience, ready for industry-level consulting.</p>
+        <h2>Events & Talks</h2>
+        <p>Conferences, live robot demonstrations, and specialized robotics programs.</p>
       </div><!-- End Section Title -->
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
 
         <div class="row g-4">
 
-          <!-- Card 1 -->
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <!-- Event 1 -->
+          <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="100">
             <div class="service-item">
               <div class="icon">
-                <i class="bi bi-stack"></i>
+                <i class="bi bi-broadcast-pin"></i>
               </div>
-              <h3>Digital Solutions</h3>
-              <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium totam rem aperiam eaque ipsa.</p>
-              <div class="card-links">
-                <a href="#" class="link-item">
-                  Learn More
-                  <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
+              <span class="event-tag">Conference Booth &amp; Demo</span>
+              <h3>IROS 2026 — Pittsburgh, USA</h3>
+              <p>Represented the ALPINE rock-wall maintenance climbing robot prototype — based on Ruben Malacarne's and Prof. Michele Focchi's research paper — at the conference booth, with live demonstration videos of the prototype in action.</p>
             </div>
-          </div><!-- End Service Item -->
+          </div><!-- End Event Item -->
 
-          <!-- Card 2 -->
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <!-- Event 2 -->
+          <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="200">
             <div class="service-item">
               <div class="icon">
-                <i class="bi bi-grid-3x3"></i>
+                <i class="bi bi-display"></i>
               </div>
-              <h3>CAD Design</h3>
-              <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur excepteur sint occaecat cupidatat.</p>
-              <div class="card-links">
-                <a href="#" class="link-item">
-                  Learn More
-                  <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
+              <span class="event-tag">Exhibition Stand &amp; Live Demo</span>
+              <h3>Maker Faire Rome — The European Edition</h3>
+              <p>Showcased the ALPINE climbing robot Bachelor's thesis prototype live on a vertical demo wall at the University of Trento booth (B12), explaining the mechanism and control stack to thousands of visitors.</p>
             </div>
-          </div><!-- End Servisce Item -->
+          </div><!-- End Event Item -->
 
-          <!-- Card 3 -->
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <!-- Event 3 -->
+          <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="300">
             <div class="service-item">
               <div class="icon">
-                <i class="bi bi-box"></i>
+                <i class="bi bi-person-arms-up"></i>
               </div>
-              <h3>3D Printing and Prototyping</h3>
-              <p>Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur vel illum qui dolorem.</p>
-              <div class="card-links">
-                <a href="#" class="link-item">
-                  Learn More
-                  <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
+              <span class="event-tag">Selective Program · Starts April 5, 2027</span>
+              <h3>The Construct — Humanoid Robotics Masterclass (2027 Cohort)</h3>
+              <p>Admitted and enrolled in the 6-month intensive program (20 spots), building a full 1.25m humanoid robot from mechanics and CAN bus electronics through to Whole-Body Control / MPC, RL walking and Vision-Language-Action models.</p>
             </div>
-          </div><!-- End Service Item -->
+          </div><!-- End Event Item -->
 
-          <!-- Card 4 -->
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <!-- Event 4 -->
+          <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="400">
             <div class="service-item">
               <div class="icon">
-                <i class="bi bi-cpu"></i>
+                <i class="bi bi-mic"></i>
               </div>
-              <h3>AI Integration</h3>
-              <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione.</p>
-              <div class="card-links">
-                <a href="#" class="link-item">
-                  Learn More
-                  <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
+              <span class="event-tag">Live Humanoid Showcase</span>
+              <h3>Unitree G1 Public Demo — Christmas Party (Dec 2026)</h3>
+              <p>Interactive live demonstration featuring humanoid dance routines and real-time voice conversations with guests, backed by an expanding knowledge-graph memory running on local inference.</p>
             </div>
-          </div><!-- End Service Item -->
-
-          <!-- Card 5 -->
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-            <div class="service-item">
-              <div class="icon">
-                <i class="bi bi-globe"></i>
-              </div>
-              <h3>Networking solutions</h3>
-              <p>At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos.</p>
-              <div class="card-links">
-                <a href="#" class="link-item">
-                  Learn More
-                  <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
-            </div>
-          </div><!-- End Service Item -->
-
-          <!-- Card 6 -->
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
-            <div class="service-item">
-              <div class="icon">
-                <i class="bi bi-gear"></i>
-              </div>
-              <h3>Process Automation</h3>
-              <p>Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus.</p>
-              <div class="card-links">
-                <a href="#" class="link-item">
-                  Learn More
-                  <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
-            </div>
-          </div><!-- End Service Item -->
+          </div><!-- End Event Item -->
 
         </div>
 
       </div>
 
-    </section><!-- /Services Section -->
+    </section><!-- /Events Section -->
 
     <!-- Portfolio Section -->
     <section id="portfolio" class="portfolio section">
@@ -789,11 +650,14 @@
 
       <div class="container-fluid" data-aos="fade-up" data-aos-delay="100">
 
-        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+        <div class="isotope-layout" data-default-filter=".filter-featured" data-layout="masonry" data-sort="original-order">
 
           <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="200">
-            <li data-filter="*" class="filter-active">
-              <i class="bi bi-grid-3x3"></i> All Projects
+            <li data-filter=".filter-featured" class="filter-active">
+              <i class="bi bi-star-fill"></i> Featured
+            </li>
+            <li data-filter="*">
+              All (34)
             </li>
             <li data-filter=".filter-robotics">
               Robotics
@@ -801,18 +665,16 @@
             <li data-filter=".filter-embedded">
               Embedded
             </li>
-            <li data-filter=".filter-devops">
-              Dev Ops
-            </li>
             <li data-filter=".filter-software">
               Software
+            </li>
+            <li data-filter=".filter-devops">
+              DevOps
             </li>
           </ul>
 
           <div class="row g-4 isotope-container" data-aos="fade-up" data-aos-delay="300">
-
-
-            <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item filter-robotics">
+            <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item filter-robotics filter-featured">
               <article class="portfolio-entry">
                 <figure class="entry-image entry-image-full">
                   <img src="https://raw.githubusercontent.com/lucahardonk/apline_robot_thesis/main/project_poster.png" width="1672" height="941" class="img-fluid" alt="ALPINE Climbing Robot Thesis" loading="lazy">
@@ -820,6 +682,7 @@
                     <div class="overlay-content">
                       <div class="entry-meta">Robotics</div>
                       <h3 class="entry-title">ALPINE Robot Thesis</h3>
+                      <p class="portfolio-desc entry-description">Rope-assisted climbing robot prototype for mountain wall operations (ESP32, ROS 2, ODrive Pro, pneumatics, Fusion 360).</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/apline_robot_thesis" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
@@ -831,7 +694,87 @@
               </article>
             </div><!-- End Portfolio Item -->
 
-            <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item filter-robotics">
+            <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item filter-robotics filter-featured">
+              <article class="portfolio-entry">
+                <figure class="entry-image entry-image-full">
+                  <img src="assets/img/portfolio/uni_natale_26.jpeg" width="715" height="1528" class="img-fluid" alt="Uni — Unitree G1 humanoid robot at the Dec 2026 Christmas party live demo" loading="lazy">
+                  <div class="entry-overlay">
+                    <div class="overlay-content">
+                      <div class="entry-meta">Robotics</div>
+                      <h3 class="entry-title">Uni — Unitree G1 Humanoid</h3>
+                      <p class="portfolio-desc entry-description">Public showcase of Unitree G1 humanoid robotics experiments: live dance routines, conversational AI with knowledge-graph memory, and low-latency local inference.</p>
+                      <div class="entry-links">
+                        <a href="https://github.com/lucahardonk/Uni_the_G1" target="_blank" rel="noopener">
+                          <i class="bi bi-arrow-right"></i>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </figure>
+              </article>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item filter-robotics filter-featured">
+              <article class="portfolio-entry">
+                <figure class="entry-image entry-image-full">
+                  <img src="https://raw.githubusercontent.com/lucahardonk/Tondo/main/project_poster.png" width="1024" height="1536" class="img-fluid" alt="Tondo" loading="lazy">
+                  <div class="entry-overlay">
+                    <div class="overlay-content">
+                      <div class="entry-meta">Robotics</div>
+                      <h3 class="entry-title">Tondo</h3>
+                      <p class="portfolio-desc entry-description">Modular differential-drive indoor butler robot running ROS 2 Jazzy, Nav2/SLAM, RPLIDAR, and Kinect v1 on Raspberry Pi 5.</p>
+                      <div class="entry-links">
+                        <a href="https://github.com/lucahardonk/Tondo" target="_blank" rel="noopener">
+                          <i class="bi bi-arrow-right"></i>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </figure>
+              </article>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item filter-robotics filter-featured">
+              <article class="portfolio-entry">
+                <figure class="entry-image entry-image-full">
+                  <img src="https://raw.githubusercontent.com/lucahardonk/ur5_manipulation/main/project_poster.png" width="1536" height="2048" class="img-fluid" alt="UR5 Manipulation - pick and place in simulation with soft gripper" loading="lazy">
+                  <div class="entry-overlay">
+                    <div class="overlay-content">
+                      <div class="entry-meta">Robotics</div>
+                      <h3 class="entry-title">UR5 Manipulation</h3>
+                      <p class="portfolio-desc entry-description">Pick-and-place robotic arm manipulation pipeline built for the Introduction to Robotics course at University of Trento.</p>
+                      <div class="entry-links">
+                        <a href="https://github.com/lucahardonk/ur5_manipulation" target="_blank" rel="noopener">
+                          <i class="bi bi-arrow-right"></i>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </figure>
+              </article>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item filter-robotics filter-featured">
+              <article class="portfolio-entry">
+                <figure class="entry-image entry-image-full">
+                  <img src="https://raw.githubusercontent.com/lucahardonk/Mark1/main/project_poster.png" width="1024" height="1536" class="img-fluid" alt="Mark1 Humanoid Arm" loading="lazy">
+                  <div class="entry-overlay">
+                    <div class="overlay-content">
+                      <div class="entry-meta">Robotics</div>
+                      <h3 class="entry-title">Mark1 Humanoid Arm</h3>
+                      <p class="portfolio-desc entry-description">Custom 3D-printed humanoid robot platform starting from an actuated multi-DOF robotic arm.</p>
+                      <div class="entry-links">
+                        <a href="https://github.com/lucahardonk/Mark1" target="_blank" rel="noopener">
+                          <i class="bi bi-arrow-right"></i>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </figure>
+              </article>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item filter-robotics filter-featured">
               <article class="portfolio-entry">
                 <figure class="entry-image entry-image-full">
                   <img src="https://raw.githubusercontent.com/lucahardonk/triple_pendulum_balancer/main/project_poster.png" width="1536" height="2048" class="img-fluid" alt="Triple Pendulum Balancer poster" loading="lazy">
@@ -839,8 +782,49 @@
                     <div class="overlay-content">
                       <div class="entry-meta">Robotics</div>
                       <h3 class="entry-title">Triple Pendulum Balancer</h3>
+                      <p class="portfolio-desc entry-description">Custom mechatronic testbed for balancing a triple inverted pendulum and validating control theory algorithms.</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/triple_pendulum_balancer" target="_blank" rel="noopener">
+                          <i class="bi bi-arrow-right"></i>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </figure>
+              </article>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item filter-robotics filter-featured">
+              <article class="portfolio-entry">
+                <figure class="entry-image entry-image-full">
+                  <img src="https://raw.githubusercontent.com/lucahardonk/CNC_V3/main/project_poster.png" width="2048" height="1152" class="img-fluid" alt="CNC V3" loading="lazy">
+                  <div class="entry-overlay">
+                    <div class="overlay-content">
+                      <div class="entry-meta">Robotics</div>
+                      <h3 class="entry-title">CNC V3</h3>
+                      <p class="portfolio-desc entry-description">Third-generation custom desktop CNC router designed for precision machining with GRBL and Fusion CAM.</p>
+                      <div class="entry-links">
+                        <a href="https://github.com/lucahardonk/CNC_V3" target="_blank" rel="noopener">
+                          <i class="bi bi-arrow-right"></i>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </figure>
+              </article>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item filter-embedded filter-featured">
+              <article class="portfolio-entry">
+                <figure class="entry-image entry-image-full">
+                  <img src="https://raw.githubusercontent.com/lucahardonk/smart_home_4.0/main/project_poster.png" width="1536" height="2048" class="img-fluid" alt="Smart Home 4.0" loading="lazy">
+                  <div class="entry-overlay">
+                    <div class="overlay-content">
+                      <div class="entry-meta">Embedded</div>
+                      <h3 class="entry-title">Smart Home 4.0</h3>
+                      <p class="portfolio-desc entry-description">Self-hosted smart home automation architecture integrating custom embedded nodes, Docker services, and local control.</p>
+                      <div class="entry-links">
+                        <a href="https://github.com/lucahardonk/smart_home_4.0" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
                         </a>
                       </div>
@@ -858,65 +842,9 @@
                     <div class="overlay-content">
                       <div class="entry-meta">Robotics</div>
                       <h3 class="entry-title">Soft Muscles</h3>
+                      <p class="portfolio-desc entry-description">Pneumatic soft-actuator artificial muscles prototyped for compliant grippers and lightweight actuation.</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/soft_muscles" target="_blank" rel="noopener">
-                          <i class="bi bi-arrow-right"></i>
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-                </figure>
-              </article>
-            </div><!-- End Portfolio Item -->
-
-            <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item filter-robotics">
-              <article class="portfolio-entry">
-                <figure class="entry-image entry-image-full">
-                  <img src="https://raw.githubusercontent.com/lucahardonk/Tondo/main/project_poster.png" width="1024" height="1536" class="img-fluid" alt="Tondo" loading="lazy">
-                  <div class="entry-overlay">
-                    <div class="overlay-content">
-                      <div class="entry-meta">Robotics</div>
-                      <h3 class="entry-title">Tondo</h3>
-                      <div class="entry-links">
-                        <a href="https://github.com/lucahardonk/Tondo" target="_blank" rel="noopener">
-                          <i class="bi bi-arrow-right"></i>
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-                </figure>
-              </article>
-            </div><!-- End Portfolio Item -->
-
-            <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item filter-robotics">
-              <article class="portfolio-entry">
-                <figure class="entry-image entry-image-full">
-                  <img src="https://raw.githubusercontent.com/lucahardonk/ur5_manipulation/main/project_poster.png" width="1536" height="2048" class="img-fluid" alt="UR5 Manipulation - pick and place in simulation with soft gripper" loading="lazy">
-                  <div class="entry-overlay">
-                    <div class="overlay-content">
-                      <div class="entry-meta">Robotics</div>
-                      <h3 class="entry-title">UR5 Manipulation</h3>
-                      <div class="entry-links">
-                        <a href="https://github.com/lucahardonk/ur5_manipulation" target="_blank" rel="noopener">
-                          <i class="bi bi-arrow-right"></i>
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-                </figure>
-              </article>
-            </div><!-- End Portfolio Item -->
-
-            <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item filter-robotics">
-              <article class="portfolio-entry">
-                <figure class="entry-image entry-image-full">
-                  <img src="https://raw.githubusercontent.com/lucahardonk/Mark1/main/project_poster.png" width="1024" height="1536" class="img-fluid" alt="Mark1 Humanoid Arm" loading="lazy">
-                  <div class="entry-overlay">
-                    <div class="overlay-content">
-                      <div class="entry-meta">Robotics</div>
-                      <h3 class="entry-title">Mark1 Humanoid Arm</h3>
-                      <div class="entry-links">
-                        <a href="https://github.com/lucahardonk/Mark1" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
                         </a>
                       </div>
@@ -934,6 +862,7 @@
                     <div class="overlay-content">
                       <div class="entry-meta">Robotics</div>
                       <h3 class="entry-title">Autonomous Drive Project</h3>
+                      <p class="portfolio-desc entry-description">Autonomous driving project combining perception, sensor fusion and path planning on a scaled vehicle platform.</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/Autonomous_Drive_Project_Ceci" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
@@ -953,6 +882,7 @@
                     <div class="overlay-content">
                       <div class="entry-meta">Robotics</div>
                       <h3 class="entry-title">Screw &amp; Bolts Recognition</h3>
+                      <p class="portfolio-desc entry-description">Computer-vision pipeline that detects and classifies screws and bolts for automated robotic assembly.</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/Screw_and_Bolts_recognition" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
@@ -972,27 +902,9 @@
                     <div class="overlay-content">
                       <div class="entry-meta">Robotics</div>
                       <h3 class="entry-title">Arctos Arm</h3>
+                      <p class="portfolio-desc entry-description">Open robotic arm with custom 3D-printed links and servo-driven joints for pick-and-place experiments.</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/arctos_arm" target="_blank" rel="noopener">
-                          <i class="bi bi-arrow-right"></i>
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-                </figure>
-              </article>
-            </div><!-- End Portfolio Item -->
-
-            <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item filter-robotics">
-              <article class="portfolio-entry">
-                <figure class="entry-image entry-image-full">
-                  <img src="https://raw.githubusercontent.com/lucahardonk/CNC_V3/main/project_poster.png" width="2048" height="1152" class="img-fluid" alt="CNC V3" loading="lazy">
-                  <div class="entry-overlay">
-                    <div class="overlay-content">
-                      <div class="entry-meta">Robotics</div>
-                      <h3 class="entry-title">CNC V3</h3>
-                      <div class="entry-links">
-                        <a href="https://github.com/lucahardonk/CNC_V3" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
                         </a>
                       </div>
@@ -1010,6 +922,7 @@
                     <div class="overlay-content">
                       <div class="entry-meta">Robotics</div>
                       <h3 class="entry-title">CNC V2</h3>
+                      <p class="portfolio-desc entry-description">Second-generation CNC router with a stiffer frame and upgraded electronics for repeatable milling.</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/CNC_V2" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
@@ -1029,6 +942,7 @@
                     <div class="overlay-content">
                       <div class="entry-meta">Robotics</div>
                       <h3 class="entry-title">Ambrogio</h3>
+                      <p class="portfolio-desc entry-description">Autonomous indoor rover prototype for teleoperated navigation, sensor logging and chassis testing.</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/ambrogio" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
@@ -1048,6 +962,7 @@
                     <div class="overlay-content">
                       <div class="entry-meta">Robotics</div>
                       <h3 class="entry-title">Progetto Grasscutter</h3>
+                      <p class="portfolio-desc entry-description">Autonomous solar-powered lawn robot with custom motor drivers and boundary-based mowing logic.</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/progetto_grasscutter" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
@@ -1067,6 +982,7 @@
                     <div class="overlay-content">
                       <div class="entry-meta">Robotics</div>
                       <h3 class="entry-title">Cronometro Hazard Bike</h3>
+                      <p class="portfolio-desc entry-description">Bike-mounted embedded instrumentation and timing rig with sensors and a real-time readout.</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/cronometro_Hazard-bike" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
@@ -1086,27 +1002,9 @@
                     <div class="overlay-content">
                       <div class="entry-meta">Embedded</div>
                       <h3 class="entry-title">Fingerprint Safe</h3>
+                      <p class="portfolio-desc entry-description">Biometric lockbox driven by a fingerprint sensor and relay actuation on a custom PCB.</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/fingerprint_safe" target="_blank" rel="noopener">
-                          <i class="bi bi-arrow-right"></i>
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-                </figure>
-              </article>
-            </div><!-- End Portfolio Item -->
-
-            <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item filter-embedded">
-              <article class="portfolio-entry">
-                <figure class="entry-image entry-image-full">
-                  <img src="https://raw.githubusercontent.com/lucahardonk/smart_home_4.0/main/project_poster.png" width="1536" height="2048" class="img-fluid" alt="Smart Home 4.0" loading="lazy">
-                  <div class="entry-overlay">
-                    <div class="overlay-content">
-                      <div class="entry-meta">Embedded</div>
-                      <h3 class="entry-title">Smart Home 4.0</h3>
-                      <div class="entry-links">
-                        <a href="https://github.com/lucahardonk/smart_home_4.0" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
                         </a>
                       </div>
@@ -1124,6 +1022,7 @@
                     <div class="overlay-content">
                       <div class="entry-meta">Embedded</div>
                       <h3 class="entry-title">FLSUN Bontec Upgrade</h3>
+                      <p class="portfolio-desc entry-description">Deep hardware and firmware upgrade of a FLSUN delta printer for reliability and print quality.</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/flsun_upgrade_bontec" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
@@ -1143,6 +1042,7 @@
                     <div class="overlay-content">
                       <div class="entry-meta">Embedded</div>
                       <h3 class="entry-title">FLSUN Pen Plotter</h3>
+                      <p class="portfolio-desc entry-description">FLSUN delta printer repurposed as a pen plotter with custom firmware and tuned G-code.</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/Flsun_plotter" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
@@ -1162,6 +1062,7 @@
                     <div class="overlay-content">
                       <div class="entry-meta">Embedded</div>
                       <h3 class="entry-title">Keyless Airbnb</h3>
+                      <p class="portfolio-desc entry-description">Keyless check-in system with remote access control, guest codes and audit logging.</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/keyless_Airbnb" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
@@ -1172,6 +1073,7 @@
                 </figure>
               </article>
             </div><!-- End Portfolio Item -->
+
             <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item filter-embedded">
               <article class="portfolio-entry">
                 <figure class="entry-image entry-image-full">
@@ -1180,6 +1082,7 @@
                     <div class="overlay-content">
                       <div class="entry-meta">Embedded</div>
                       <h3 class="entry-title">Room Presence Detection</h3>
+                      <p class="portfolio-desc entry-description">Multi-sensor room occupancy detection feeding Home Assistant automations with false-positive filtering.</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/room_presence_detection" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
@@ -1199,6 +1102,7 @@
                     <div class="overlay-content">
                       <div class="entry-meta">Embedded</div>
                       <h3 class="entry-title">Contagocce Giardino</h3>
+                      <p class="portfolio-desc entry-description">Garden drip-irrigation drop counter that logs watering cycles to a local dashboard.</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/contagoccie_giardino" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
@@ -1218,6 +1122,7 @@
                     <div class="overlay-content">
                       <div class="entry-meta">Embedded</div>
                       <h3 class="entry-title">Parcheggio Mamma</h3>
+                      <p class="portfolio-desc entry-description">Ultrasonic driveway parking assist with distance feedback and an e-ink display for reverse manoeuvres.</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/parcheggio_mamma" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
@@ -1237,6 +1142,7 @@
                     <div class="overlay-content">
                       <div class="entry-meta">Embedded</div>
                       <h3 class="entry-title">Bottle Recycle</h3>
+                      <p class="portfolio-desc entry-description">Computer-vision bottle sorter that identifies and separates recyclable containers automatically.</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/bottle_recycle" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
@@ -1256,6 +1162,7 @@
                     <div class="overlay-content">
                       <div class="entry-meta">Embedded</div>
                       <h3 class="entry-title">Riflessi Paolo</h3>
+                      <p class="portfolio-desc entry-description">Interactive mirror installation combining distance sensors with generative visuals.</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/riflessi_paolo" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
@@ -1275,6 +1182,7 @@
                     <div class="overlay-content">
                       <div class="entry-meta">Embedded</div>
                       <h3 class="entry-title">Personal Password Manager</h3>
+                      <p class="portfolio-desc entry-description">Self-hosted password manager with local encryption and a minimal web interface.</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/personal_password_manager" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
@@ -1294,7 +1202,7 @@
                     <div class="overlay-content">
                       <div class="entry-meta">Software</div>
                       <h3 class="entry-title">Next-Gen Network Slicing</h3>
-                      <p class="entry-description">Dynamic TCP flow allocation in SDN with Mininet, Ryu and OpenFlow.</p>
+                      <p class="portfolio-desc entry-description">Dynamic TCP flow allocation in SDN with Mininet, Ryu and OpenFlow.</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/next_gen_network_slicing" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
@@ -1314,6 +1222,7 @@
                     <div class="overlay-content">
                       <div class="entry-meta">Software</div>
                       <h3 class="entry-title">Piano Note Detector</h3>
+                      <p class="portfolio-desc entry-description">Real-time piano note detection from microphone input using FFT-based pitch analysis.</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/piano_note_detector" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
@@ -1333,6 +1242,7 @@
                     <div class="overlay-content">
                       <div class="entry-meta">Software</div>
                       <h3 class="entry-title">Machine Learning Exercises</h3>
+                      <p class="portfolio-desc entry-description">Progressive machine-learning exercises covering regression, classification and neural networks.</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/MachineLearningExercises" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
@@ -1352,6 +1262,7 @@
                     <div class="overlay-content">
                       <div class="entry-meta">Software</div>
                       <h3 class="entry-title">Asteroids (Boot.dev)</h3>
+                      <p class="portfolio-desc entry-description">Retro Asteroids game built in Python while working through the Boot.dev backend curriculum.</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/Asteroids_boot.dev" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
@@ -1369,8 +1280,9 @@
                   <img src="https://raw.githubusercontent.com/lucahardonk/TSG_bot_organizer/main/project_poster.png" width="800" height="1130" class="img-fluid" alt="TSG Bot Organizer" loading="lazy">
                   <div class="entry-overlay">
                     <div class="overlay-content">
-                      <div class="entry-meta">Dev Ops</div>
+                      <div class="entry-meta">DevOps</div>
                       <h3 class="entry-title">TSG Bot Organizer</h3>
+                      <p class="portfolio-desc entry-description">Automation bot that organises schedules and reminders, deployed as a containerised service.</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/TSG_bot_organizer" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
@@ -1388,8 +1300,9 @@
                   <img src="https://raw.githubusercontent.com/lucahardonk/magazzieniere_v3/main/project_poster.png" width="1024" height="1536" class="img-fluid" alt="Magazziniere v3" loading="lazy">
                   <div class="entry-overlay">
                     <div class="overlay-content">
-                      <div class="entry-meta">Dev Ops</div>
+                      <div class="entry-meta">DevOps</div>
                       <h3 class="entry-title">Magazziniere v3</h3>
+                      <p class="portfolio-desc entry-description">Warehouse inventory manager v3 with stock tracking and a self-hosted database backend.</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/magazzieniere_v3" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
@@ -1407,8 +1320,9 @@
                   <img src="https://raw.githubusercontent.com/lucahardonk/local_10_fast_fingers/main/project_poster.png" width="1024" height="1536" class="img-fluid" alt="Local 10 Fast Fingers" loading="lazy">
                   <div class="entry-overlay">
                     <div class="overlay-content">
-                      <div class="entry-meta">Dev Ops</div>
+                      <div class="entry-meta">DevOps</div>
                       <h3 class="entry-title">Local 10 Fast Fingers</h3>
+                      <p class="portfolio-desc entry-description">Self-hosted typing-speed benchmark running entirely offline as a local web app.</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/local_10_fast_fingers" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
@@ -1426,8 +1340,9 @@
                   <img src="assets/img/portfolio/dietista_luca_ceci.png" width="800" height="1130" class="img-fluid" alt="Dietista Luca &amp; Ceci" loading="lazy">
                   <div class="entry-overlay">
                     <div class="overlay-content">
-                      <div class="entry-meta">Dev Ops</div>
+                      <div class="entry-meta">DevOps</div>
                       <h3 class="entry-title">Dietista Luca &amp; Ceci</h3>
+                      <p class="portfolio-desc entry-description">Nutritionist website and meal-planning tool built as a fast, dependency-free static site.</p>
                       <div class="entry-links">
                         <a href="https://github.com/lucahardonk/dietista_luca_ceci" target="_blank" rel="noopener">
                           <i class="bi bi-arrow-right"></i>
@@ -1447,8 +1362,6 @@
 
     </section><!-- /Portfolio Section -->
 
-    <!--testimonials.html -->
-    <!-- frequently asked questions.html-->
 
     <!-- Contact Section -->
     <section id="contact" class="contact section light-background">
@@ -1465,7 +1378,7 @@
           <div class="col-lg-5">
             <div class="info-box" data-aos="fade-up" data-aos-delay="200">
               <h3>Contact Info</h3>
-              <p> </p>
+              <p>Available for robotics internships, thesis collaborations and interesting hardware problems.</p>
 
               <div class="info-item" data-aos="fade-up" data-aos-delay="300">
                 <div class="icon-box">
@@ -1473,69 +1386,45 @@
                 </div>
                 <div class="content">
                   <h4>My Location</h4>
-                  <p>Trento, Italy 89841 </p>
+                  <p>Trento, Italy (38123)</p>
                 </div>
               </div>
 
               <div class="info-item" data-aos="fade-up" data-aos-delay="400">
                 <div class="icon-box">
-                  <i class="bi bi-telephone"></i>
+                  <i class="bi bi-envelope"></i>
                 </div>
                 <div class="content">
-                  <h4>LinkedIn or telegram bot</h4>
+                  <h4>Email Address</h4>
+                  <p><a href="mailto:luca.hardonk@gmail.com">luca.hardonk@gmail.com</a></p>
                 </div>
               </div>
 
               <div class="info-item" data-aos="fade-up" data-aos-delay="500">
                 <div class="icon-box">
-                  <i class="bi bi-envelope"></i>
+                  <i class="bi bi-github"></i>
                 </div>
                 <div class="content">
-                  <h4>Email Address</h4>
-                  <p>luca.hardonk@studenti.unitn.it</p>
+                  <h4>GitHub</h4>
+                  <p><a href="https://github.com/lucahardonk" target="_blank" rel="noopener">github.com/lucahardonk</a></p>
                 </div>
               </div>
             </div>
           </div>
-          <!-- get in touch form
+
           <div class="col-lg-7">
             <div class="contact-form" data-aos="fade-up" data-aos-delay="300">
               <h3>Get In Touch</h3>
-              <p>Feel free to contact me for collaborations, technical questions, or project opportunities.</p>
+              <p>The fastest way to reach me is by email — I usually reply within a day. For code, schematics and build logs, have a look around on GitHub.</p>
 
-              <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
-                <div class="row gy-4">
+              <div class="contact-actions">
+                <a href="mailto:luca.hardonk@gmail.com" class="btn btn-primary"><i class="bi bi-envelope-paper"></i> Email Me</a>
+                <a href="https://github.com/lucahardonk" target="_blank" rel="noopener" class="btn btn-outline"><i class="bi bi-github"></i> GitHub Profile</a>
+              </div>
 
-                  <div class="col-md-6">
-                    <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
-                  </div>
-
-                  <div class="col-md-6 ">
-                    <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
-                  </div>
-
-                  <div class="col-12">
-                    <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
-                  </div>
-
-                  <div class="col-12">
-                    <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
-                  </div>
-
-                  <div class="col-12 text-center">
-                    <div class="loading">Loading</div>
-                    <div class="error-message"></div>
-                    <div class="sent-message">Your message has been sent. Thank you!</div>
-
-                    <button type="submit" class="btn">Send Message</button>
-                  </div>
-
-                </div>
-              </form>
-
+              <p class="contact-note">Downloadable PDF CV and updated LinkedIn / X profiles coming soon.</p>
             </div>
           </div>
-          -->
 
         </div>
 
@@ -1549,46 +1438,38 @@
 
     <div class="container">
       <div class="copyright text-center ">
-        <p>© <span>Copyright</span> <strong class="px-1 sitename">Style</strong> <span>All Rights Reserved</span></p>
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">Luca Hardonk</strong> <span>2026. All Rights Reserved.</span></p>
       </div>
       <div class="social-links d-flex justify-content-center">
-        <a href=""><i class="bi bi-twitter-x"></i></a>
-        <a href=""><i class="bi bi-facebook"></i></a>
-        <a href=""><i class="bi bi-instagram"></i></a>
-        <a href=""><i class="bi bi-linkedin"></i></a>
+        <a href="https://github.com/lucahardonk" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a href="mailto:luca.hardonk@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
       </div>
-      <div class="credits">
-        <!-- All the links in the footer should remain intact. -->
-        <!-- You can delete the links only if you've purchased the pro version. -->
-        <!-- Licensing information: https://bootstrapmade.com/license/ -->
-        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
-        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+      <div class="credits text-center">
+        <p>Robotics &amp; AI Engineer — Trento, Italy (38123)</p>
       </div>
     </div>
 
   </footer>
 
   <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <a href="#hero" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
   <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
   <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
 
-  <!-- script to fade logo and title when scolling down -->
+  <!-- script to fade logo and title when scrolling down -->
   <script>
   document.addEventListener("scroll", () => {
     const logo = document.querySelector("#header .logo");
 
-    if (window.scrollY > 100) {   // dopo 100px di scroll
+    if (window.scrollY > 100) {
       logo.classList.add("fade-out");
     } else {
       logo.classList.remove("fade-out");
@@ -1604,12 +1485,19 @@
     const heroYears    = document.querySelector("#hero .stat-item:nth-child(2) .purecounter");
     const heroSystems  = document.querySelector("#hero .stat-item:nth-child(3) .purecounter");
 
-    heroProjects?.setAttribute("data-purecounter-end", GLOBAL_STATS.projectsCompleted);
-    heroYears?.setAttribute("data-purecounter-end", GLOBAL_STATS.yearsExperience);
-    heroSystems?.setAttribute("data-purecounter-end", GLOBAL_STATS.systemsDeployed);
+    [
+      [heroProjects, GLOBAL_STATS.projectsCompleted],
+      [heroYears, GLOBAL_STATS.yearsExperience],
+      [heroSystems, GLOBAL_STATS.systemsDeployed]
+    ].forEach(function(pair) {
+      const el = pair[0];
+      if (!el) return;
+      el.setAttribute("data-purecounter-end", pair[1]);
+      el.textContent = pair[1];
+    });
 
     // Skills Summary – Years
-    const summaryYears = document.querySelector(".skills-summary .stat-item .stat-number");
+    const summaryYears = document.querySelector(".skills-summary .stat-years");
     summaryYears && (summaryYears.innerText = GLOBAL_STATS.yearsExperience + "+");
 
     // Skills Summary – Projects
@@ -1627,7 +1515,7 @@
 
 
   <!-- Main JS File -->
-  <script src="assets/js/main.js?v=20261214b"></script>
+  <script src="assets/js/main.js?v=20261221"></script>
 
 </body>
 
